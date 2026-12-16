@@ -1,0 +1,42 @@
+# RNAcentral Sequences Scraper Starter
+
+> Zero-dependency Python and Node.js CLI starter for the RNAcentral Sequences Scraper Apify Actor. Reads the public RNAcentral REST API and returns one JSON row per RNA record with url, description, md5, xrefs, length, rna_type, sequence, is_active, publications, rnacentral_id, distinct_databases, count_distinct_organisms, source and scraped_at, plus starter fields for sequence length, GC content, identifier validity, length buckets and run summaries.
+
+## Quick facts
+
+- Product: https://apify.com/benthepythondev/rnacentral-sequences-scraper
+- Endpoint: POST https://api.apify.com/v2/acts/benthepythondev~rnacentral-sequences-scraper/run-sync-get-dataset-items
+- Auth: Authorization: Bearer $APIFY_TOKEN (free token at https://console.apify.com/settings/integrations)
+- Price: Free $0.0025 per result ($2.50 per 1,000 results); Bronze $0.00225; Silver $0.002125; Gold $0.002; Actor Start $0.00005 on Free per GB of memory (minimum one event)
+- Limits: query 1 to 200 characters (default human); maxResults 1 to 100 in the starter (default 10), 1 to 1000 in the Actor schema, pages above 100 can time out upstream
+- Source: public RNAcentral REST API at https://rnacentral.org/api/v1/rna/, documented at https://docs.rnacentral.org/api, no RNAcentral key needed
+- Query behavior: the REST endpoint returned the same first records for different search strings in live probes on 2026-12-16; treat a run as a slice of the current record order
+- Licence: RNAcentral data are CC0; starter code is MIT
+- Derived fields: sequence_length, length_matches_sequence, has_sequence, sequence_preview, gc_percent, md5_valid, rnacentral_id_valid, has_xrefs, has_publications, length_bucket, query_in_description, records_returned, unique_ids, active_records, total_bases, average_length, max_length, rna_type_count, longest_id
+- Last verified: 2026-12-16 against live actor n43aczjQRwyJevAl1
+
+## Files
+
+- python/fetch_rnacentral.py: Python 3.9+ CLI, zero dependencies
+- node/fetch_rnacentral.mjs: Node.js 18+ CLI, zero dependencies
+- examples/sample-input.json: sample input
+- examples/sample-output.json: three real rows from public run i6uMg2mLhh1NvnaWr on 2026-12-16
+- skills/rnacentral-sequences-scraper-starter/SKILL.md: Agent Skill for coding assistants
+- schema/: input, dataset, output and actor snapshot JSON
+- tests/test_starter.py: unit tests
+
+## Example input
+
+{"query":"human","maxResults":3}
+
+## Output fields
+
+url, description, md5, xrefs, length, rna_type, sequence, is_active, publications, rnacentral_id, distinct_databases, count_distinct_organisms, source, scraped_at. The starter adds sequence_length, length_matches_sequence, has_sequence, sequence_preview, gc_percent, md5_valid, rnacentral_id_valid, has_xrefs, has_publications, length_bucket, query_in_description, records_returned, unique_ids, active_records, total_bases, average_length, max_length, rna_type_count and longest_id.
+
+## Example command
+
+python3 python/fetch_rnacentral.py --query human --max-results 10 --csv sequences.csv
+
+## Attribution
+
+Data source: https://rnacentral.org/ and https://docs.rnacentral.org/api. Independent MIT-licensed starter, not an official RNAcentral or Apify product.

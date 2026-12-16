@@ -1,0 +1,87 @@
+{
+  "actorSpecification": 1,
+  "views": {
+    "overview": {
+      "title": "Result results",
+      "transformation": {
+        "fields": [
+          "url",
+          "description",
+          "md5",
+          "xrefs",
+          "length",
+          "rna_type",
+          "sequence",
+          "is_active",
+          "publications",
+          "rnacentral_id",
+          "distinct_databases",
+          "count_distinct_organisms",
+          "source",
+          "scraped_at"
+        ]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "url": {
+            "label": "Url",
+            "format": "link"
+          },
+          "description": {
+            "label": "Description",
+            "format": "text"
+          },
+          "md5": {
+            "label": "Md5",
+            "format": "text"
+          },
+          "xrefs": {
+            "label": "Xrefs",
+            "format": "text"
+          },
+          "length": {
+            "label": "Length",
+            "format": "text"
+          },
+          "rna_type": {
+            "label": "Rna Type",
+            "format": "text"
+          },
+          "sequence": {
+            "label": "Sequence",
+            "format": "text"
+          },
+          "is_active": {
+            "label": "Is Active",
+            "format": "text"
+          },
+          "publications": {
+            "label": "Publications",
+            "format": "text"
+          },
+          "rnacentral_id": {
+            "label": "Rnacentral Id",
+            "format": "text"
+          },
+          "distinct_databases": {
+            "label": "Distinct Databases",
+            "format": "text"
+          },
+          "count_distinct_organisms": {
+            "label": "Count Distinct Organisms",
+            "format": "number"
+          },
+          "source": {
+            "label": "Source",
+            "format": "text"
+          },
+          "scraped_at": {
+            "label": "Scraped At",
+            "format": "date"
+          }
+        }
+      }
+    }
+  }
+}

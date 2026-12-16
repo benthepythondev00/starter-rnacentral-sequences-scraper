@@ -1,0 +1,36 @@
+{
+  "actor": {
+    "id": "n43aczjQRwyJevAl1",
+    "fullName": "benthepythondev/rnacentral-sequences-scraper",
+    "title": "RNAcentral Sequences Scraper",
+    "url": "https://apify.com/benthepythondev/rnacentral-sequences-scraper"
+  },
+  "pricing": {
+    "apify-actor-start": {
+      "FREE": 5e-05,
+      "BRONZE": 4.5e-05,
+      "SILVER": 4.25e-05,
+      "GOLD": 4e-05
+    },
+    "apify-default-dataset-item": {
+      "FREE": 0.0025,
+      "BRONZE": 0.00225,
+      "SILVER": 0.002125,
+      "GOLD": 0.002
+    }
+  },
+  "defaultRunOptions": {
+    "build": "latest",
+    "timeoutSecs": 300,
+    "memoryMbytes": 512
+  },
+  "sampleRun": {
+    "runId": "i6uMg2mLhh1NvnaWr",
+    "datasetId": "8Ofr181a3qHIfgrzc",
+    "startedAt": "2026-12-16T21:56:26.671Z",
+    "status": "SUCCEEDED",
+    "buildNumber": "1.0.1",
+    "rows": 3
+  },
+  "verifiedAt": "2026-12-16"
+}
